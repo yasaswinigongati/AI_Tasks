@@ -31,6 +31,5 @@ The first run downloads the embedding model (about 80 MB).
 
 ## Sample output
 
-`sample_outputs/retrieval_output.txt` holds real retrieval results for
-`sample_inputs/questions.txt`. It was produced without an LLM key, so it shows
-retrieved chunks and refusals but no generated answers.
+`sample_outputs/llm_output.txt` holds LLM answers with retrieved chunks.
+`sample_outputs/retrieval_output.txt` shows retrieval without an LLM key.

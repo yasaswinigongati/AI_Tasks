@@ -35,8 +35,9 @@ Tests use a fake LLM, so they need no key or internet.
 
 ## Sample output
 
-`sample_outputs/rule_based_output.txt` holds real output from the rule-based
-mode for `sample_inputs/complaints.txt`.
+
+`sample_outputs/llm_output.txt` holds LLM results and
+`sample_outputs/rule_based_output.txt` holds the keyword-rule fallback.
 
 ## Limitation
 
