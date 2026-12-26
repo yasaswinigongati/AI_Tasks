@@ -1,0 +1,10 @@
+Maintenance Safety Instructions
+
+Before any repair
+Stop the equipment, switch off the main isolator and apply lockout and tagout. Verify zero energy by trying to start the machine before touching moving parts.
+
+Personal protective equipment
+Wear safety glasses, safety shoes and close-fitting clothing. Do not wear loose gloves near rotating parts.
+
+Electrical hazards
+Only a qualified electrician may open a control panel. If you notice smoke, sparks or a burning smell, press the emergency stop, isolate power and inform the supervisor. Never use water on an electrical fire.

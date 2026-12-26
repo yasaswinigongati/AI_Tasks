@@ -1,0 +1,10 @@
+Equipment Troubleshooting Guide
+
+Conveyor vibration
+If the conveyor belt starts vibrating, stop the conveyor and isolate power. Check roller alignment, look for worn or seized idler bearings, remove material built up on pulleys and verify belt tension.
+
+Motor overheating
+Common causes are overload, blocked ventilation, low supply voltage and failing bearings. Stop the motor, let it cool, clean the air vents and measure the running current against the nameplate rating.
+
+Unusual noise
+Squealing usually means a slipping belt. Grinding usually means a failed bearing. Knocking can indicate a loose coupling or loose mounting bolts.

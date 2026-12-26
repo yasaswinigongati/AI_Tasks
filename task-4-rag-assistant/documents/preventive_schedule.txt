@@ -1,0 +1,13 @@
+Preventive Maintenance Schedule
+
+Daily
+Walk-around visual check, listen for abnormal noise and confirm that emergency stops are accessible.
+
+Weekly
+Check belt tension, clean sensor faces and inspect guards.
+
+Monthly
+Check motor mounting bolts, record motor current and temperature, and inspect electrical terminals for looseness.
+
+Every six months
+Change gearbox oil and calibrate temperature and pressure sensors.

@@ -1,0 +1,10 @@
+Conveyor Belt Maintenance Manual
+
+Routine inspection
+Inspect belt tension every week. A slack belt slips and a tight belt overloads the bearings. Look for cuts, frayed edges and damaged splices. Check that the belt runs centred on the pulleys.
+
+Lubrication
+Grease roller and pulley bearings every 250 operating hours. Do not let grease touch the belt surface, because it causes slipping and damages the rubber.
+
+Belt alignment
+If the belt drifts to one side, check that the idlers are square to the frame and adjust the tail pulley in small steps. Run the belt for a few minutes after each adjustment.

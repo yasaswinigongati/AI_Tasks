@@ -1,0 +1,57 @@
+No LLM_API_KEY found. Using keyword rules.
+{
+  "id": 1,
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "Matched by keyword rules.",
+  "complaint": "The motor wiring is damaged",
+  "classified_by": "rules"
+}
+{
+  "id": 2,
+  "category": "Mechanical",
+  "priority": "Medium",
+  "reason": "Matched by keyword rules.",
+  "complaint": "The conveyor belt is making unusual noises",
+  "classified_by": "rules"
+}
+{
+  "id": 3,
+  "category": "Sensor",
+  "priority": "Medium",
+  "reason": "Matched by keyword rules.",
+  "complaint": "The temperature sensor is not displaying readings",
+  "classified_by": "rules"
+}
+{
+  "id": 4,
+  "category": "Unknown",
+  "priority": "High",
+  "reason": "Matched by keyword rules.",
+  "complaint": "The machine suddenly stopped working",
+  "classified_by": "rules"
+}
+{
+  "id": 5,
+  "category": "Unknown",
+  "priority": "Low",
+  "reason": "Matched by keyword rules.",
+  "complaint": "There is a slight scratch on the panel label",
+  "classified_by": "rules"
+}
+{
+  "id": 6,
+  "category": "Unknown",
+  "priority": "Medium",
+  "reason": "Matched by keyword rules.",
+  "complaint": "Something is wrong with the machine",
+  "classified_by": "rules"
+}
+{
+  "id": 7,
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "Matched by keyword rules.",
+  "complaint": "Sparks are coming out of the control panel",
+  "classified_by": "rules"
+}

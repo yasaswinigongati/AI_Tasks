@@ -1,0 +1,6 @@
+chromadb>=1.0
+tokenizers<1.0  # 1.x breaks the ChromaDB embedding model
+langchain-text-splitters>=0.3
+openai>=1.50
+python-dotenv>=1.0
+pytest>=8

@@ -1,0 +1,7 @@
+Sensor Operating and Fault Procedures
+
+Temperature sensor not reading
+Check the cable for breaks, confirm the connector is tight and measure the resistance of the RTD element. A PT100 element should read about 100 ohms at 0 degrees Celsius. Replace the element if the circuit is open.
+
+Proximity sensor missing detections
+Clean the sensing face, check the gap between sensor and target and confirm the indicator LED changes state.

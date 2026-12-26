@@ -1,0 +1,31 @@
+# AI Developer Assessment
+
+- Task 1: Maintenance Agent (LLM + SQLite)
+- Task 4: RAG Assistant (ChromaDB + LLM)
+
+Needs Python 3.10+ and a free Groq API key (console.groq.com).
+
+## Task 1
+
+    cd task-1-maintenance-agent
+    pip install -r requirements.txt
+    copy .env.example .env      (add your key in .env)
+    python main.py --file sample_inputs/complaints.txt
+    python main.py "Motor is overheating"
+    cd ..
+
+## Task 4
+
+    cd task-4-rag-assistant
+    pip install -r requirements.txt
+    copy .env.example .env      (add your key in .env)
+    python main.py --file sample_inputs/questions.txt
+    python main.py "Why is the conveyor belt vibrating?"
+    cd ..
+
+## Tests
+
+    python -m pytest
+
+Sample results are in each `sample_outputs` folder.
+Assumptions, trade-offs and improvements are in `documentation`.

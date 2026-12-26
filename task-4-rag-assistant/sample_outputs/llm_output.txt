@@ -1,0 +1,212 @@
+
+Question: What should I do if the conveyor belt starts vibrating?
+
+Retrieved chunks:
+
+  1. troubleshooting_guide.txt (similarity 0.792)
+  Equipment Troubleshooting Guide
+
+Conveyor vibration
+If the conveyor belt starts vibrating, stop the conveyor and isolate power. Check roller alignment, look for worn or seized idler bearings, remove material built up on pulleys and verify belt tension.
+
+  2. conveyor_maintenance.txt (similarity 0.662)
+  Conveyor Belt Maintenance Manual
+
+Routine inspection
+Inspect belt tension every week. A slack belt slips and a tight belt overloads the bearings. Look for cuts, frayed edges and damaged splices. Check that the belt runs centred on the pulleys.
+
+  3. conveyor_maintenance.txt (similarity 0.52)
+  Lubrication
+Grease roller and pulley bearings every 250 operating hours. Do not let grease touch the belt surface, because it causes slipping and damages the rubber.
+
+Belt alignment
+If the belt drifts to one side, check that the idlers are square to the frame and adjust the tail pulley in small steps. Run the belt for a few minutes after each adjustment.
+
+Answer: If the conveyor belt starts vibrating, you should:
+
+1. Stop the conveyor and isolate its power.  
+2. Check the roller alignment.  
+3. Inspect the idler bearings for wear or seizure.  
+4. Remove any material that has built up on the pulleys.  
+5. Verify that the belt tension is correct.  
+
+**Source file(s) used:**  
+- troubleshooting_guide.txt
+------------------------------------------------------------
+
+Question: How do I inspect a conveyor belt?
+
+Retrieved chunks:
+
+  1. conveyor_maintenance.txt (similarity 0.715)
+  Conveyor Belt Maintenance Manual
+
+Routine inspection
+Inspect belt tension every week. A slack belt slips and a tight belt overloads the bearings. Look for cuts, frayed edges and damaged splices. Check that the belt runs centred on the pulleys.
+
+  2. troubleshooting_guide.txt (similarity 0.64)
+  Equipment Troubleshooting Guide
+
+Conveyor vibration
+If the conveyor belt starts vibrating, stop the conveyor and isolate power. Check roller alignment, look for worn or seized idler bearings, remove material built up on pulleys and verify belt tension.
+
+  3. conveyor_maintenance.txt (similarity 0.445)
+  Lubrication
+Grease roller and pulley bearings every 250 operating hours. Do not let grease touch the belt surface, because it causes slipping and damages the rubber.
+
+Belt alignment
+If the belt drifts to one side, check that the idlers are square to the frame and adjust the tail pulley in small steps. Run the belt for a few minutes after each adjustment.
+
+Answer: To inspect a conveyor belt, follow these steps:
+
+1. **Check belt tension** – Inspect the tension every week.  
+2. **Look for damage** – Examine the belt for cuts, frayed edges, and damaged splices.  
+3. **Verify alignment** – Ensure the belt runs centered on the pulleys.  
+4. **Check supporting components** – Inspect roller alignment, idler bearings for wear or seizure, and remove any material buildup on pulleys.  
+
+These steps are drawn from the routine inspection guidelines in **conveyor_maintenance.txt** and the vibration troubleshooting advice in **troubleshooting_guide.txt**.
+------------------------------------------------------------
+
+Question: What should I do before repairs?
+
+Retrieved chunks:
+
+  1. preventive_schedule.txt (similarity 0.494)
+  Preventive Maintenance Schedule
+
+Daily
+Walk-around visual check, listen for abnormal noise and confirm that emergency stops are accessible.
+
+Weekly
+Check belt tension, clean sensor faces and inspect guards.
+
+Monthly
+Check motor mounting bolts, record motor current and temperature, and inspect electrical terminals for looseness.
+
+  2. safety_instructions.txt (similarity 0.455)
+  Maintenance Safety Instructions
+
+Before any repair
+Stop the equipment, switch off the main isolator and apply lockout and tagout. Verify zero energy by trying to start the machine before touching moving parts.
+
+Personal protective equipment
+Wear safety glasses, safety shoes and close-fitting clothing. Do not wear loose gloves near rotating parts.
+
+Answer: Before starting any repair, you should:
+
+1. Stop the equipment.  
+2. Switch off the main isolator.  
+3. Apply lockout and tagout.  
+4. Verify that the machine is de‑energized by attempting to start it before touching any moving parts.  
+
+*Sources used: safety_instructions.txt*
+------------------------------------------------------------
+
+Question: Why is my motor overheating?
+
+Retrieved chunks:
+
+  1. troubleshooting_guide.txt (similarity 0.6)
+  Motor overheating
+Common causes are overload, blocked ventilation, low supply voltage and failing bearings. Stop the motor, let it cool, clean the air vents and measure the running current against the nameplate rating.
+
+Unusual noise
+Squealing usually means a slipping belt. Grinding usually means a failed bearing. Knocking can indicate a loose coupling or loose mounting bolts.
+
+Answer: The motor may be overheating because of one or more of the following common causes listed in the guide:
+
+- **Overload** – the motor is running above its rated load.  
+- **Blocked ventilation** – air vents are obstructed, preventing proper cooling.  
+- **Low supply voltage** – insufficient voltage can cause excess current draw.  
+- **Failing bearings** – worn bearings increase friction and heat.
+
+These are the primary reasons mentioned for motor overheating.  
+**Source file(s) used:** [troubleshooting_guide.txt]
+------------------------------------------------------------
+
+Question: My temperature sensor shows no reading, what do I check?
+
+Retrieved chunks:
+
+  1. sensor_procedures.txt (similarity 0.593)
+  Sensor Operating and Fault Procedures
+
+Temperature sensor not reading
+Check the cable for breaks, confirm the connector is tight and measure the resistance of the RTD element. A PT100 element should read about 100 ohms at 0 degrees Celsius. Replace the element if the circuit is open.
+
+  2. sensor_procedures.txt (similarity 0.367)
+  Proximity sensor missing detections
+Clean the sensing face, check the gap between sensor and target and confirm the indicator LED changes state.
+
+Answer: Check the temperature sensor by following the procedure in **sensor_procedures.txt**:
+
+1. Inspect the cable for any breaks or damage.  
+2. Confirm that the connector is tight and secure.  
+3. Measure the resistance of the RTD element.  
+   - A PT100 element should read about **100 Ω at 0 °C**.  
+4. If the resistance indicates an open circuit, replace the element.  
+
+**Source file used:** sensor_procedures.txt
+------------------------------------------------------------
+
+Question: How often should gearbox oil be changed?
+
+Retrieved chunks:
+
+  1. preventive_schedule.txt (similarity 0.736)
+  Every six months
+Change gearbox oil and calibrate temperature and pressure sensors.
+
+  2. conveyor_maintenance.txt (similarity 0.333)
+  Lubrication
+Grease roller and pulley bearings every 250 operating hours. Do not let grease touch the belt surface, because it causes slipping and damages the rubber.
+
+Belt alignment
+If the belt drifts to one side, check that the idlers are square to the frame and adjust the tail pulley in small steps. Run the belt for a few minutes after each adjustment.
+
+Answer: Gearbox oil should be changed every six months.  
+Source file(s) used: preventive_schedule.txt
+------------------------------------------------------------
+
+Question: What should I do if I see sparks in the control panel?
+
+Retrieved chunks:
+
+  1. safety_instructions.txt (similarity 0.533)
+  Electrical hazards
+Only a qualified electrician may open a control panel. If you notice smoke, sparks or a burning smell, press the emergency stop, isolate power and inform the supervisor. Never use water on an electrical fire.
+
+Answer: If you see sparks in the control panel, press the emergency stop, isolate the power, and inform the supervisor.  
+Source file(s) used: safety_instructions.txt
+------------------------------------------------------------
+
+Question: What does a grinding noise mean?
+
+Retrieved chunks:
+
+  1. troubleshooting_guide.txt (similarity 0.536)
+  Motor overheating
+Common causes are overload, blocked ventilation, low supply voltage and failing bearings. Stop the motor, let it cool, clean the air vents and measure the running current against the nameplate rating.
+
+Unusual noise
+Squealing usually means a slipping belt. Grinding usually means a failed bearing. Knocking can indicate a loose coupling or loose mounting bolts.
+
+Answer: Grinding usually means a failed bearing.  
+Source: [troubleshooting_guide.txt]
+------------------------------------------------------------
+
+Question: Who invented the telephone?
+
+Retrieved chunks:
+  (none above the similarity threshold)
+
+Answer: The knowledge base does not contain enough information to answer this.
+------------------------------------------------------------
+
+Question: What is the best recipe for chocolate cake?
+
+Retrieved chunks:
+  (none above the similarity threshold)
+
+Answer: The knowledge base does not contain enough information to answer this.
+------------------------------------------------------------

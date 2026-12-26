@@ -1,0 +1,56 @@
+{
+  "id": 1,
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "Damaged motor wiring poses a safety hazard",
+  "complaint": "The motor wiring is damaged",
+  "classified_by": "llm"
+}
+{
+  "id": 2,
+  "category": "Mechanical",
+  "priority": "Medium",
+  "reason": "Unusual belt noise indicates potential wear or misalignment.",
+  "complaint": "The conveyor belt is making unusual noises",
+  "classified_by": "llm"
+}
+{
+  "id": 3,
+  "category": "Sensor",
+  "priority": "Medium",
+  "reason": "Sensor not displaying readings, causing degraded monitoring",
+  "complaint": "The temperature sensor is not displaying readings",
+  "classified_by": "llm"
+}
+{
+  "id": 4,
+  "category": "Unknown",
+  "priority": "High",
+  "reason": "Machine stopped working",
+  "complaint": "The machine suddenly stopped working",
+  "classified_by": "llm"
+}
+{
+  "id": 5,
+  "category": "Unknown",
+  "priority": "Low",
+  "reason": "Scratch on label is cosmetic",
+  "complaint": "There is a slight scratch on the panel label",
+  "classified_by": "llm"
+}
+{
+  "id": 6,
+  "category": "Unknown",
+  "priority": "Low",
+  "reason": "Insufficient details to determine severity",
+  "complaint": "Something is wrong with the machine",
+  "classified_by": "llm"
+}
+{
+  "id": 7,
+  "category": "Electrical",
+  "priority": "High",
+  "reason": "Sparks indicate an electrical fault",
+  "complaint": "Sparks are coming out of the control panel",
+  "classified_by": "llm"
+}
